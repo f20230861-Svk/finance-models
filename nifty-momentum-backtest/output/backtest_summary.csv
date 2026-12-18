@@ -1,0 +1,5 @@
+,CAGR,Volatility,Sharpe (rf 6.5%),Max drawdown,Best month,Worst month,Growth of ₹1 lakh,Avg monthly turnover
+Momentum top 10,0.2247,0.2081,0.7672,-0.4421,0.1464,-0.3182,1100928.2582,0.2519
+Momentum + 200-DMA filter,0.1915,0.2052,0.6164,-0.4421,0.1403,-0.3182,795122.7476,0.2664
+Equal-weight Nifty 50 stocks,0.1684,0.1645,0.6281,-0.3839,0.1576,-0.2367,630636.4358,
+Nifty 50 index,0.0947,0.1613,0.184,-0.3844,0.1468,-0.2325,291737.9014,
